@@ -1,0 +1,17 @@
+# Core Framework & Server
+flask
+flask-cors
+
+# Database & Storage
+pymysql
+influxdb-client==1.40.0
+
+# Data Validation & Config
+python-dotenv==1.0.1
+
+# Networking & Monitoring
+pysnmp-lextudio>=6.1.2
+requests
+
+# Prometheus
+prometheus-client
